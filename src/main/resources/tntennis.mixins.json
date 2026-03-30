@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "net.lugo.tntennis.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"SportPhysicsHandlerMixin",
+		"SulfurCubeEntityMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

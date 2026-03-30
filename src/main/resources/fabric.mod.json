@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "tntennis",
+	"version": "${version}",
+	"name": "TNTennis Sulfur Cubes",
+	"description": "TNTennis Sulfur Cubes",
+	"authors": [
+		"Lugo_Sieben"
+	],
+	"contact": {
+		"homepage": "https://github.com/lugosieben/",
+		"sources": "https://github.com/lugosieben/tntennis"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/tntennis/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.lugo.tntennis.TNTennisSulfurCubes"
+		]
+	},
+	"mixins": [
+		"tntennis.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*",
+		"ruined_mclive": "1.0.6"
+	}
+}
